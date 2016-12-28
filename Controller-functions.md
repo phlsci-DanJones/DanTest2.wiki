@@ -13,19 +13,19 @@ This page shows the mapping of buttons on the controller to functions in the rob
 * Start button
 * Black button
 * White button
-* Left thumbstick
- * Up
- * Down
- * Left
- * Right
-* Right thumbstick
- * Up
- * Down
- * Left
- * Right
-* Directional pad [[Drive Code]]
+* Left thumbstick - Software spec: [[Forward and reverse code]]
  * Up - Drive forward
  * Down - Drive backward
+ * Left
+ * Right
+* Right thumbstick - Software spec: [[Steering code]]
+ * Up
+ * Down
+ * Left - Turn left
+ * Right - Turn right
+* Directional pad - Software spec: [[Jog Code]]
+ * Up - Jog (slowly) forward
+ * Down - Jog (slowly) backward
  * Left
  * Right
 
