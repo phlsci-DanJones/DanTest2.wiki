@@ -1,3 +1,1 @@
-# Steering code
-
 The rate of steering is proportional to the extent the thumbstick is pressed. The algorithm is ...
