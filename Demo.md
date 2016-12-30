@@ -5,5 +5,5 @@ List
 * x
 * y
 *   a
-*   b [Page for B]
+*   b [[Page for B]]
 
